@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://danmuji149.github.io/sitemap.xml
+Sitemap: https://danmuji149.github.io/public-data-test/sitemap.xml
