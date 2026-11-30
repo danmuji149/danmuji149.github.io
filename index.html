@@ -71,6 +71,10 @@ footer.site{background:#0c2340;color:#c8d8ee;padding:30px 0 40px;font-size:13px}
 footer.site a{color:#fff}
 footer.site .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:12px;font-weight:700}
 footer.site p{margin:0 0 6px}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
+details.faq summary{cursor:pointer;font-weight:800;font-size:14.5px;color:var(--ink);list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq p{margin:8px 0 2px;font-size:14px;color:var(--sub)}
 </style>
 <script type="application/ld+json">
 {
@@ -91,7 +95,7 @@ footer.site p{margin:0 0 6px}
       "isPartOf": { "@id": "https://danmuji149.github.io/#website" },
       "name": "생활정보 찾기 | 달빛어린이병원·심야약국·공영주차장·전기차 충전소",
       "inLanguage": "ko-KR",
-      "dateModified": "2026-11-28"
+      "dateModified": "2026-11-30"
     },
     {
       "@type": "ItemList",
@@ -102,6 +106,54 @@ footer.site p{margin:0 0 6px}
         { "@type": "ListItem", "position": 3, "name": "전국 공영주차장 찾기", "url": "https://danmuji149.github.io/public-parking/" },
         { "@type": "ListItem", "position": 4, "name": "전기차 급속충전소 찾기", "url": "https://danmuji149.github.io/ev-charger/" }
       ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "이 사이트는 어떤 곳인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "공공데이터포털과 응급의료포털 E-Gen에 공개된 자료를 보기 쉽게 정리한 무료 생활정보 사이트입니다. 달빛어린이병원·심야약국·공영주차장·전기차 급속충전소 네 가지를 다루며, 회원가입이나 앱 설치 없이 브라우저에서 바로 쓸 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "정보는 언제 기준인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "달빛어린이병원과 심야·휴일 약국은 2026년 11월 기준, 공영주차장은 지자체별 2026년 4~11월 기준, 전기차 충전소는 공공데이터포털 등록본(2022년 10월)입니다. 각 페이지 상단과 데이터 출처 안내에 기준일을 적어 두었습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "정보가 실제와 다른데요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "공공데이터는 기관이 신고한 값이라 임시 휴무, 요금 인상, 운영시간 변경이 반영되지 않았을 수 있습니다. 방문 전 전화로 확인하시고, 오류를 발견하면 문의처로 알려 주세요. 확인되는 대로 다음 갱신에 반영합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "앱 설치나 위치정보 제공이 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "필요 없습니다. 네 페이지 모두 정적 페이지라 브라우저만 있으면 되고, 현재 위치를 서버로 보내지 않습니다. 시·도와 검색어로 직접 찾는 방식입니다. 휴대폰에서는 홈 화면에 추가해 앱처럼 쓸 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "광고는 왜 표시되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사이트 운영비를 충당하기 위해 Google AdSense 광고를 게재합니다. 광고는 구글이 게재하며, 쿠키와 광고 식별자 사용에 관한 내용은 개인정보처리방침 및 광고 고지에서 확인할 수 있습니다. 광고 수익은 정보 제공과 자료 갱신에 쓰입니다."
+      }
     }
   ]
 }
@@ -182,6 +234,15 @@ footer.site p{margin:0 0 6px}
     </ul>
     <p><strong>이용 조건</strong> — 달빛어린이병원·심야약국 자료(국립중앙의료원, 공공데이터포털)는 <strong>이용허락범위 제한 없음</strong>, 공영주차장 표준데이터는 <strong>저작자표시</strong>, 전기차 충전소 정보는 <strong>공공누리 제1유형(출처표시)</strong>입니다. 네 가지 모두 출처와 기준일을 표시해 사용하고 있습니다.</p>
     <div class="note"><b>안내:</b> 공공데이터는 신고값이라 실제 현장과 다를 수 있습니다. 병원·약국·주차장·충전소를 방문하기 전에 전화나 운영기관 안내로 한 번 더 확인하세요. 응급 상황에서는 119에 연락하세요.</div>
+  </section>
+
+  <section class="doc" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <details class="faq"><summary>이 사이트는 어떤 곳인가요?</summary><p>공공데이터포털과 응급의료포털 E-Gen에 공개된 자료를 보기 쉽게 정리한 무료 생활정보 사이트입니다. 달빛어린이병원·심야약국·공영주차장·전기차 급속충전소 네 가지를 다루며, 회원가입이나 앱 설치 없이 브라우저에서 바로 쓸 수 있습니다.</p></details>
+    <details class="faq"><summary>정보는 언제 기준인가요?</summary><p>달빛어린이병원과 심야·휴일 약국은 2026년 11월 기준, 공영주차장은 지자체별 2026년 4~11월 기준, 전기차 충전소는 공공데이터포털 등록본(2022년 10월)입니다. 각 페이지 상단과 데이터 출처 안내에 기준일을 적어 두었습니다.</p></details>
+    <details class="faq"><summary>정보가 실제와 다른데요.</summary><p>공공데이터는 기관이 신고한 값이라 임시 휴무, 요금 인상, 운영시간 변경이 반영되지 않았을 수 있습니다. 방문 전 전화로 확인하시고, 오류를 발견하면 문의처로 알려 주세요. 확인되는 대로 다음 갱신에 반영합니다.</p></details>
+    <details class="faq"><summary>앱 설치나 위치정보 제공이 필요한가요?</summary><p>필요 없습니다. 네 페이지 모두 정적 페이지라 브라우저만 있으면 되고, 현재 위치를 서버로 보내지 않습니다. 시·도와 검색어로 직접 찾는 방식입니다. 휴대폰에서는 홈 화면에 추가해 앱처럼 쓸 수 있습니다.</p></details>
+    <details class="faq"><summary>광고는 왜 표시되나요?</summary><p>사이트 운영비를 충당하기 위해 Google AdSense 광고를 게재합니다. 광고는 구글이 게재하며, 쿠키와 광고 식별자 사용에 관한 내용은 개인정보처리방침 및 광고 고지에서 확인할 수 있습니다. 광고 수익은 정보 제공과 자료 갱신에 쓰입니다.</p></details>
   </section>
 
   <section class="doc">
